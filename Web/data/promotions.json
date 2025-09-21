@@ -1,0 +1,16 @@
+[
+  {
+    "username": "student",
+    "title": "Mentoring neuer Erstsemester",
+    "points": 12,
+    "date": "2024-04-18",
+    "description": "Begleitung einer Studierendengruppe im Rahmen des Mentoring-Programms."
+  },
+  {
+    "username": "student",
+    "title": "Tutorium Programmierung",
+    "points": 8,
+    "date": "2024-03-05",
+    "description": "Wöchentliche Übungsgruppe mit Vorbereitung der Aufgaben."
+  }
+]

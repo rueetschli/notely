@@ -1,0 +1,18 @@
+[
+  {
+    "username": "student",
+    "title": "Mathematik II Klausur",
+    "date": "2024-07-15",
+    "time": "09:00",
+    "location": "Hörsaal A",
+    "description": "Analysis & lineare Algebra, Schwerpunkt Integrale."
+  },
+  {
+    "username": "student",
+    "title": "Informatik Projektprüfung",
+    "date": "2024-07-28",
+    "time": "13:30",
+    "location": "Labor 3",
+    "description": "Abschlusspräsentation des Teamprojektes."
+  }
+]
